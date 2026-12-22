@@ -17,7 +17,7 @@ export const buscarLatLngPorEndereco = async (endereco: any) => {
   const response = await axios.get(`https://api.opencagedata.com/geocode/v1/json`, {
     params: {
       q: enderecoFormatado,
-      key: import.meta.env.CHAVE_CAPTURA_LOCAL,
+      key: import.meta.env.VITE_CHAVE_CAPTURA_LOCAL,
     }
   });
 
